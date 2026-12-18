@@ -1,0 +1,37 @@
+[
+    {
+        "matricula": "F1001",
+        "senha": "123456",
+        "nome": "Mariana Silva",
+        "cargo": "Desenvolvedora Web",
+        "setor": "Tecnologia",
+        "projetos": [
+            { "nome": "Site Institucional", "nota1": 8.5, "nota2": 9, "atrasos": 1 },
+            { "nome": "Sistema de Vendas", "nota1": 7.5, "nota2": 8, "atrasos": 2 },
+            { "nome": "Aplicativo Interno", "nota1": 9, "nota2": 9.5, "atrasos": 0 }
+        ]
+    },
+    {
+        "matricula": "F1002",
+        "senha": "654321",
+        "nome": "Pedro Henrique",
+        "cargo": "Analista de Suporte",
+        "setor": "Tecnologia",
+        "projetos": [
+            { "nome": "Migração de Servidores", "nota1": 5, "nota2": 6, "atrasos": 4 },
+            { "nome": "Central de Atendimento", "nota1": 8, "nota2": 9, "atrasos": 1 },
+            { "nome": "Inventário de Redes", "nota1": 7, "nota2": 8, "atrasos": 2 }
+        ]
+    },
+    {
+        "matricula": "F1003",
+        "senha": "abc123",
+        "nome": "Ana Costa",
+        "cargo": "Analista de Dados",
+        "setor": "Inteligência de Negócios",
+        "projetos": [
+            { "nome": "Painel de Indicadores", "nota1": 9, "nota2": 10, "atrasos": 0 },
+            { "nome": "Relatório Mensal", "nota1": 6, "nota2": 7, "atrasos": 2 }
+        ]
+    }
+]

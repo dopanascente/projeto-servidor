@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu perfil</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">Empresa · Portal do funcionário · 2026/02</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>{{CARGO}} · Setor {{SETOR}} · Matrícula {{MATRICULA}}</p>
+    <section class="resumo">
+      <div class="indicador">Média geral<strong>{{MEDIA}}</strong></div>
+      <div class="indicador">Projetos<strong>{{TOTAL}}</strong></div>
+      <div class="indicador">Total de atrasos<strong>{{ATRASOS}}</strong></div>
+    </section>
+    <h2>Perfil do funcionário</h2>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Projeto</th><th>Aval. 1</th><th>Aval. 2</th><th>Média</th><th>Atrasos</th></tr></thead>
+        <tbody>{{PROJETOS}}</tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>
